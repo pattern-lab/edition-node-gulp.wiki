@@ -1,7 +1,7 @@
 1. update master branch after pushing there from dev
 2. `npm install` `npm update` to be certain
 3. `gulp patternlab:version` to confirm what you expect
-4. `gulp pl-serve` to make sure it runs
+4. `gulp patternlab:serve` to make sure it runs
 5. copy contents of directory, EXCLUDING 
  * `.git/`
  * `.github/`
