@@ -5,6 +5,13 @@ WIP on `dev` not yet released
 <h2></h2>
 -->
 
+###### v1.2.1
+June 21st, 2016
+
+- [x] [CHG] [Updated shared assets to use npm registered packages](https://github.com/pattern-lab/edition-node-gulp/pull/50/commits/d36fa330e3f9db8defb4c334c36434afee249fde)
+
+<h2></h2>
+
 ###### v1.2.0
 June 21st, 2016
 
