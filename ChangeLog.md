@@ -5,6 +5,13 @@ WIP on `dev` not yet released
 <h2></h2>
 -->
 
+###### v1.2.0
+June 21st, 2016
+
+- [x] [CHG] [Updated dependencies to core 2.0.0, shared assets 3.0.0](https://github.com/pattern-lab/edition-node-gulp/commit/c0e534583b01f0e4e7207945302ad3f9382c6eca)
+
+<h2></h2>
+
 ###### v1.1.0
 June 20th, 2016
 
