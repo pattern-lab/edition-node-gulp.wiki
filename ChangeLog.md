@@ -8,14 +8,14 @@ WIP on `dev` not yet released
 ###### v1.2.1
 June 21st, 2016
 
-- [x] [CHG] [Updated shared assets to use npm registered packages](https://github.com/pattern-lab/edition-node-gulp/pull/50/commits/d36fa330e3f9db8defb4c334c36434afee249fde)
+- [x] [CHG] [Updated shared assets to use npm registered packages](https://github.com/pattern-lab/edition-node-gulp/pull/50/commits/d36fa330e3f9db8defb4c334c36434afee249fde) | @bmuenzenmeyer
 
 <h2></h2>
 
 ###### v1.2.0
 June 21st, 2016
 
-- [x] [CHG] [Updated dependencies to core 2.0.0, shared assets 3.0.0](https://github.com/pattern-lab/edition-node-gulp/commit/c0e534583b01f0e4e7207945302ad3f9382c6eca)
+- [x] [CHG] [Updated dependencies to core 2.0.0, shared assets 3.0.0](https://github.com/pattern-lab/edition-node-gulp/commit/c0e534583b01f0e4e7207945302ad3f9382c6eca) | @bmuenzenmeyer
 
 <h2></h2>
 
