@@ -5,6 +5,13 @@ WIP on `dev` not yet released
 <h2></h2>
 -->
 
+###### v1.2.2
+June 22nd, 2016
+
+- [x] [FIX] [Update defaultShowPatternInfo config to false per spec](https://github.com/pattern-lab/edition-node-gulp/commit/43be5d1d236d21a22a32b770cfd5b6510e5db996) | @bmuenzenmeyer
+
+<h2></h2>
+
 ###### v1.2.1
 June 21st, 2016
 
