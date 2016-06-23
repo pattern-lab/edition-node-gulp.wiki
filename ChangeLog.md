@@ -5,6 +5,13 @@ WIP on `dev` not yet released
 <h2></h2>
 -->
 
+###### v1.2.3
+June 23rd, 2016
+
+- [x] [FIX] [Fix gulp task omission and recursive image copy glob](https://github.com/pattern-lab/edition-node-gulp/pull/53/commits/fee91460f5014dcae3f72e9b97ebff2af321ca86) | @bmuenzenmeyer
+
+<h2></h2>
+
 ###### v1.2.2
 June 22nd, 2016
 
