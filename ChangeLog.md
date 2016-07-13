@@ -5,6 +5,14 @@ WIP on `dev` not yet released
 <h2></h2>
 -->
 
+###### v1.2.4
+July 13th, 2016
+
+- [x] [CHG] [Determine what to ship inside source](https://github.com/pattern-lab/edition-node-gulp/issues/34) | @bmuenzenmeyer
+- [x] [CHG] [Readme updates for commands and install](https://github.com/pattern-lab/edition-node-gulp/pull/59/commits/a307332edd2f7fdf83ea093b26c84c3db9add971) | @bmuenzenmeyer
+
+<h2></h2>
+
 ###### v1.2.3
 June 23rd, 2016
 
