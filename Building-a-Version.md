@@ -6,7 +6,7 @@
  * `.git/`
  * `.github/`
  * `patternlab.json` if it exists
- * AFTER WDD, exclude `node_modules/`
+ * `node_modules/`
 6. move to a separate directory
 7. test from new directory
 8. zip
