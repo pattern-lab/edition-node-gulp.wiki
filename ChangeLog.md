@@ -1,9 +1,15 @@
 <!--###### vX.X.X
 WIP on `dev` not yet released
 - [ ] [WORK] Link | @credit
-- [ ] [WORK] Link | @credit
+- [ ] [WORK] Link | @credit 
 <h2></h2>
 -->
+
+###### vX.X.X
+WIP on `dev` not yet released
+- [X] [ADD] [Add default output file suffixes](https://github.com/pattern-lab/edition-node-gulp/commit/7d6effc85f1cb3ccde234d50f38ca4ba3c3a957a) | @bmuenzenmeyer
+- [X] [ADD] [Dodge underscore bug by default](https://github.com/pattern-lab/edition-node-gulp/pull/71) | @geoffp
+<h2></h2>
 
 ###### v1.2.4
 July 13th, 2016
