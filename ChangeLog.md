@@ -5,10 +5,14 @@ WIP on `dev` not yet released
 <h2></h2>
 -->
 
-###### vX.X.X
+###### v1.3.0
 WIP on `dev` not yet released
 - [X] [ADD] [Add default output file suffixes](https://github.com/pattern-lab/edition-node-gulp/commit/7d6effc85f1cb3ccde234d50f38ca4ba3c3a957a) | @bmuenzenmeyer
 - [X] [ADD] [Dodge underscore bug by default](https://github.com/pattern-lab/edition-node-gulp/pull/71) | @geoffp
+- [X] [ADD] [Added notes about running with local gulp to the README](https://github.com/pattern-lab/edition-node-gulp/pull/72/commits/585736d324e51158dab7e7373a738a26e5851bc6) | @bmuenzenmeyer
+- [X] [ADD] [Added postinstall hook to install found starterkit](https://github.com/pattern-lab/edition-node-gulp/pull/72/commits/83aceae6d61faf897cfd7f6d811693f8b4c248f0) | @bmuenzenmeyer
+
+
 <h2></h2>
 
 ###### v1.2.4
