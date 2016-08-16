@@ -6,7 +6,7 @@ WIP on `dev` not yet released
 -->
 
 ###### v1.3.0
-WIP on `dev` not yet released
+August 16th, 2016
 - [X] [ADD] [Add default output file suffixes](https://github.com/pattern-lab/edition-node-gulp/commit/7d6effc85f1cb3ccde234d50f38ca4ba3c3a957a) | @bmuenzenmeyer
 - [X] [ADD] [Dodge underscore bug by default](https://github.com/pattern-lab/edition-node-gulp/pull/71) | @geoffp
 - [X] [ADD] [Added notes about running with local gulp to the README](https://github.com/pattern-lab/edition-node-gulp/pull/72/commits/585736d324e51158dab7e7373a738a26e5851bc6) | @bmuenzenmeyer
