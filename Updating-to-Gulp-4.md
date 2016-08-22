@@ -18,5 +18,5 @@ You can confirm the right versions are installed using
 ```
 gulp -v
 [22:35:42] CLI version 1.2.1 (at time of writing)
-[22:35:42] Local verion 4.0.0-alpha.2
+[22:35:42] Local veraion 4.0.0-alpha.2
 ```
