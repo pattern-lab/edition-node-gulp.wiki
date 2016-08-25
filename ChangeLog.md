@@ -6,7 +6,7 @@ WIP on `dev` not yet released
 -->
 
 ###### v1.3.1
-WIP on `dev` not yet released
+August 25th, 2016
 - [X] [FIX] [File changes sometimes cause double reloads](https://github.com/pattern-lab/edition-node-gulp/issues/74) | @bmuenzenmeyer
 
 
