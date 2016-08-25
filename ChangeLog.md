@@ -5,6 +5,14 @@ WIP on `dev` not yet released
 <h2></h2>
 -->
 
+###### v1.3.1
+August 24th, 2016
+- [X] [FIX] [File changes sometimes cause double reloads](https://github.com/pattern-lab/edition-node-gulp/issues/74) | @bmuenzenmeyer
+
+
+
+<h2></h2>
+
 ###### v1.3.0
 August 16th, 2016
 - [X] [ADD] [Add default output file suffixes](https://github.com/pattern-lab/edition-node-gulp/commit/7d6effc85f1cb3ccde234d50f38ca4ba3c3a957a) | @bmuenzenmeyer
