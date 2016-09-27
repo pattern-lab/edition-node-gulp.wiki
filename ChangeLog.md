@@ -5,9 +5,13 @@ WIP on `dev` not yet released
 <h2></h2>
 -->
 
+###### v1.3.2
+September 27th, 2016
+- [X] [FIX] [Postinstall error prevents use of edition-node-gulp as a dependency](https://github.com/pattern-lab/edition-node-gulp/issues/79)
+
 ###### v1.3.1
 August 25th, 2016
-- [X] [FIX] [File changes sometimes cause double reloads](https://github.com/pattern-lab/edition-node-gulp/issues/74) | @bmuenzenmeyer
+- [X] [FIX] [File changes sometimes cause double reloads]() | @bmuenzenmeyer
 
 
 
