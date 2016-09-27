@@ -8,6 +8,7 @@ WIP on `dev` not yet released
 ###### v1.3.2
 September 27th, 2016
 - [X] [FIX] [Postinstall error prevents use of edition-node-gulp as a dependency](https://github.com/pattern-lab/edition-node-gulp/issues/79)
+- [X] [ADD] [add npm script to run local gulp](https://github.com/pattern-lab/edition-node-gulp/issues/76)
 
 <h2></h2>
 
