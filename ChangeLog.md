@@ -5,6 +5,12 @@ WIP on `dev` not yet released
 <h2></h2>
 -->
 
+###### v1.3.3
+November 2nd, 2016
+- [X] [FIX] [File copies failing on Windows globs](https://github.com/pattern-lab/edition-node-gulp/issues/85) | @bmuenzenmeyer
+
+<h2></h2>
+
 ###### v1.3.2
 September 27th, 2016
 - [X] [FIX] [Postinstall error prevents use of edition-node-gulp as a dependency](https://github.com/pattern-lab/edition-node-gulp/issues/79) | @bmuenzenmeyer
