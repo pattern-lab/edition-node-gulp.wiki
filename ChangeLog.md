@@ -5,6 +5,12 @@ WIP on `dev` not yet released
 <h2></h2>
 -->
 
+###### v1.3.4
+November 5th, 2016
+- [X] [RE-FIX] [File copies failing on Windows globs, resolve path with proper concatenation of globs and watches](https://github.com/pattern-lab/edition-node-gulp/issues/85) | @bmuenzenmeyer
+
+<h2></h2>
+
 ###### v1.3.3
 November 2nd, 2016
 - [X] [FIX] [File copies failing on Windows globs](https://github.com/pattern-lab/edition-node-gulp/issues/85) | @bmuenzenmeyer
