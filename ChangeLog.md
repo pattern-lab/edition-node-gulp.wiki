@@ -5,6 +5,11 @@ WIP on `dev` not yet released
 <h2></h2>
 -->
 
+WIP on `dev` not yet released
+- [ ] [FIX] [Remove console.log from gulpfile](https://github.com/pattern-lab/edition-node-gulp/commit/c68b022095d5b488d0ffdcf7b08f62c69486a2fe) | @bmuenzenmeyer
+
+<h2></h2>
+
 ###### v1.3.4
 November 5th, 2016
 - [X] [RE-FIX] [File copies failing on Windows globs, resolve path with proper concatenation of globs and watches](https://github.com/pattern-lab/edition-node-gulp/issues/85) | @bmuenzenmeyer
