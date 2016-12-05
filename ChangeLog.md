@@ -6,7 +6,7 @@ WIP on `dev` not yet released
 -->
 
 WIP on `dev` not yet released
-- [ ] [FIX] [Remove console.log from gulpfile](https://github.com/pattern-lab/edition-node-gulp/commit/c68b022095d5b488d0ffdcf7b08f62c69486a2fe) | @bmuenzenmeyer
+- [x] [FIX] [Remove console.log from gulpfile](https://github.com/pattern-lab/edition-node-gulp/commit/c68b022095d5b488d0ffdcf7b08f62c69486a2fe) | @bmuenzenmeyer
 
 <h2></h2>
 
