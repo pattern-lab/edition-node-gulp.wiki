@@ -5,8 +5,14 @@ WIP on `dev` not yet released
 <h2></h2>
 -->
 
+###### v1.4.0
 WIP on `dev` not yet released
-- [x] [FIX] [Remove console.log from gulpfile](https://github.com/pattern-lab/edition-node-gulp/commit/c68b022095d5b488d0ffdcf7b08f62c69486a2fe) | @bmuenzenmeyer
+- [X] CHG: [allow es6 syntax; make the build() function return a promise to support async building](https://github.com/pattern-lab/edition-node-gulp/commit/75fe2c543d2234521bcef0f2235bc9a930f9aa5e) | @geoffp
+- [X] CHG: [support both async and sync versions of pattern lab](https://github.com/pattern-lab/edition-node-gulp/commit/300887a4be9aacedd4f99afa10c19dbaa8a344c5) | @geoffp
+- [X] CHG: [Improve watcher reliability](https://github.com/pattern-lab/edition-node-gulp/commit/f8b33def83951a549a04390f21c0a02f4b14da97) | @geoffp
+- [X] ADD: [add 'npm start' script, making global gulp optional](https://github.com/pattern-lab/edition-node-gulp/commit/fd287de88fa50e63556c4baa87e4f8487cae8a50) | @geoffp
+- [X] ADD: [watch for JS files changes](https://github.com/pattern-lab/edition-node-gulp/commit/9db56a0f438cd88ba7e7d9564aec2d216d70acc3) | @geoffp
+- [x] FIX [Remove console.log from gulpfile](https://github.com/pattern-lab/edition-node-gulp/commit/c68b022095d5b488d0ffdcf7b08f62c69486a2fe) | @bmuenzenmeyer
 
 <h2></h2>
 
