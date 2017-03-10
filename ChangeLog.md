@@ -6,7 +6,7 @@ WIP on `dev` not yet released
 -->
 
 ###### v1.4.0
-WIP on `dev` not yet released
+March 10th, 2017
 - [X] CHG: [allow es6 syntax; make the build() function return a promise to support async building](https://github.com/pattern-lab/edition-node-gulp/commit/75fe2c543d2234521bcef0f2235bc9a930f9aa5e) | @geoffp
 - [X] CHG: [support both async and sync versions of pattern lab](https://github.com/pattern-lab/edition-node-gulp/commit/300887a4be9aacedd4f99afa10c19dbaa8a344c5) | @geoffp
 - [X] CHG: [Improve watcher reliability](https://github.com/pattern-lab/edition-node-gulp/commit/f8b33def83951a549a04390f21c0a02f4b14da97) | @geoffp
