@@ -5,6 +5,10 @@ WIP on `dev` not yet released
 <h2></h2>
 -->
 
+WIP on `dev-2.0` not yet released
+- [X] [DEL] [Removed pattern states from patternlab-config.json](https://github.com/pattern-lab/edition-node-gulp/pull/96) | @benhalverson 
+<h2></h2>
+
 ###### v1.4.0
 March 10th, 2017
 - [X] CHG: [allow es6 syntax; make the build() function return a promise to support async building](https://github.com/pattern-lab/edition-node-gulp/commit/75fe2c543d2234521bcef0f2235bc9a930f9aa5e) | @geoffp
